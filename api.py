@@ -26,6 +26,7 @@ def load_key():
 
 
 def call(path, key, **params):
+    key = urllib.parse.unquote(key.strip())   # Encoding 키(%2B 등)를 넣어도 동작하게
     q = urllib.parse.urlencode({"serviceKey": key, "returnType": "JSON", **params})
     req = urllib.request.Request(f"{BASE}/{path}?{q}", headers={"User-Agent": "benefits-blog/0.1"})
     for attempt in range(6):
