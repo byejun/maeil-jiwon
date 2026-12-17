@@ -137,7 +137,7 @@ function match(x){
   if(S.sido){const local=x.sido===S.sido&&(!S.city||!x.city||x.city===S.city);if(!(local||(S.nat&&x.sido==="전국")))return false}
   if(S.users.size){const u=x.users;const ok=(S.users.has("p")&&/개인|가구/.test(u))||(S.users.has("s")&&/소상공인/.test(u))||(S.users.has("c")&&/법인/.test(u));if(!ok)return false}
   if(S.field.size&&!S.field.has(x.field))return false;
-  if(S.stype.size&&![...S.stype].some(t=>x.stype.startsWith(t)))return false;
+  if(S.stype.size&&![...S.stype].some(t=>x.stype.split("||").some(s=>s.startsWith(t))))return false;
   if(S.always&&x.dueType!=="상시신청")return false;
   if(x.cond[0]==="1"){
     if(S.age!==""){const a=+S.age;if(x.ageFrom!=null&&a<x.ageFrom)return false;if(x.ageTo!=null&&a>x.ageTo)return false}
@@ -156,7 +156,7 @@ function ageText(x){
 const regionText=x=>x.sido==="전국"?"전국":(x.sido+" "+(x.city||"")).trim();
 function card(x){
   return `<article class="card">
-   <div class="meta"><span class="tag ${x.stype.startsWith("현금")?"cash":""}">${esc(x.stype||"기타")}</span>${esc(x.field)} · ${esc(x.orgType)} · ${esc(x.dueType)}</div>
+   <div class="meta">${(x.stype||"기타").split("||").map(s=>`<span class="tag ${s.startsWith("현금")?"cash":""}">${esc(s)}</span>`).join("")}${esc(x.field)} · ${esc(x.orgType)} · ${esc(x.dueType)}</div>
    <h3>${esc(x.name)}</h3>
    ${x.summary?`<p class="sum">${esc(x.summary)}</p>`:""}
    <div>🏢 ${esc(x.org)}</div>
