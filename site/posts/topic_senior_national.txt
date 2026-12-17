@@ -1,0 +1,133 @@
+<style>
+.bf{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;padding:12px 16px;margin:14px 0;background:#fff;font-size:17px;line-height:1.65}
+.bf h3{margin:2px 0 6px;font-size:21px;line-height:1.4}.bf .m{font-size:15px;color:#555}
+.bf .t{display:inline-block;font-size:14px;font-weight:bold;padding:1px 8px;border-radius:6px;background:#e6f4f1;color:#0f766e;margin-right:4px}
+.bf .t.c{background:#fff1e0;color:#b45309}.bf b.k{display:block;margin-top:8px;color:#333}
+.bf .q{white-space:pre-wrap;background:#f8faf9;border-radius:8px;padding:8px 10px;margin-top:2px}
+.bf a.g{display:inline-block;margin-top:10px;padding:9px 16px;border-radius:8px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold}
+.bx{border:1px solid #d9dee5;border-radius:10px;padding:14px 16px;margin:0 0 16px;background:#f4f8f7;font-size:17px;line-height:1.7}
+.wn{border:1px solid #f0e2a0;border-radius:10px;padding:10px 14px;background:#fffbe6;font-size:15px;line-height:1.6;margin:0 0 16px}
+.sb{display:inline-block;padding:12px 20px;border-radius:10px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold;font-size:18px}
+</style>
+<div class="bx">정부 부처와 전국 단위 공공기관이 운영하는 혜택 가운데, 공공데이터에 <b>대상 나이가 55~70세 이상부터</b>로 등록된 개인·가구 대상 혜택을 많이 찾는 순서로 골랐어요. 사는 지역(시·군·구)에서 따로 주는 혜택은 검색 페이지에서 지역을 고르면 함께 볼 수 있어요.<br><br><a class="sb" href="https://byejun.github.io/maeil-jiwon/?age=65" target="_blank" rel="noopener">🔎 내 나이·지역으로 맞춤 혜택 찾기</a></div>
+<div class="wn">⚠️ 아래 내용은 공공데이터(행정안전부_대한민국 공공서비스(혜택) 정보 (공공데이터포털)) 원문을 그대로 옮긴 거예요. 실제로 받을 수 있는지와 금액·기간은 담당 기관이 판단하니, <b>신청 전에 꼭 원문과 문의처로 확인</b>해 주세요. (2026-12-17 기준)</div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 행정·안전 · 보건복지부</div><h3>1. 기초연금</h3><div>만 65세 이상 전체 노인인구 중 소득하위70%에 현금 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 만 65세 이상 노인으로 소득 인정액이 선정기준액(보건복지부 장관이 매년 결정·고시하는 금액) 이하인 자
+○ 대상자 : 만 65세 이상 노인인구의 70% 수준</div><b class="k">지원 내용</b><div class="q">○ 단독가구 최고 349,700원(2026년)
+○ 부부가구 최고 559,520원(2026년)
+○ 국민연금 가입기간 및 급여액, 가구 유형, 소득 인정액 수준에 따라 감액될 수 있음</div><b class="k">신청 방법 · 문의</b><div class="q">직접입력
+문의: 보건복지상담센터/129||국민연금공단 콜센터/1355</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=72548&amp;bnefType=all&amp;svcId=SSE000000170" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금(융자)</span> 생활안정 · 보건복지부</div><h3>2. 노후긴급자금 대부지원</h3><div>만 60세이상 국민연금수급자에게 의료비, 배우자장제비, 전월세보증금 등 긴급자금 대출</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 만 60세 이상의 국민연금 수급자</div><b class="k">지원 내용</b><div class="q">○ 만 60세 이상의 국민연금 수급자
+ - 전·월세보증금, 의료비(배우자 포함), 배우자 장제비, 재해복구비 용도의 긴급생활자금으로 본인의 연간 연금수령액의 2배(최대 1,000만원)이내로 실소요액 대부</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 국민연금공단 콜센터/1355</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=760851&amp;bnefType=all&amp;svcId=WII000000300" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">의료지원</span><span class="t c">현금</span> 보건·의료 · 보건복지부</div><h3>3. 치매 치료관리비 지원</h3><div>치매 어르신에게 약제비와 진료비의 본인부담금 지원 (최대 월 3만 원)</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 주민등록기준 보건소(치매안심센터)에 치매환자로 등록된 자로서
+치매치료관리비 지원을 받고자하는 자</div><b class="k">지원 내용</b><div class="q">○ 지원내용
+ - 치매치료관리비 보험급여분 중 본인부담금에 대해 월 3만원(연36만원)
+   상한 내 실비 지원
+  (치매약제비 본인부담금 + 약 처방 당일의 진료비 본인부담금)
+ - 비급여항목(상급병실료 등) 제외</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 치매상담콜센터 관할 보건소(치매안심센터)/1899-9988</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=701075&amp;bnefType=all&amp;svcId=135200000125" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">봉사/기부</span><span class="t">서비스(일자리)</span> 고용·창업 · 보건복지부</div><h3>4. 노인일자리 및 사회활동 지원</h3><div>65세(민간형 60세) 이상 노인에게  민간형, 공익형 등의 노인일자리 제공</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 노인공익활동사업 : 65세 이상 기초연금수급자
+○ 노인역량활용사업 : 65세 이상(일부 유형 60세 이상)
+○ 민간형 : 60세 이상</div><b class="k">지원 내용</b><div class="q">○ 노인공익활동사업 : 노인이 자기만족과 성취감 향상 및 지역사회 공익증진을 위해 자발적으로 참여하는 봉사활동(노노케어, 학교급식지원 봉사 등)
+○ 노인역량활용사업 : 노인의 경력과 활동역량을 활용하여 사회적 도움이 필요한 영역에 서비스를 제공하는 일자리(장애인, 아동, 노인 서비스 지원 등)
+○ 노인역량활용 선도모델 : 외부자원(인적,물적)을 활용한 사회서비스 분야 신노년세대 맞춤형 일자리
+○ 민간형
+ - (공동체사업단) 노인 일자리 사업단의 제조, 판매 등 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청||방문신청
+문의: 보건복지상담센터/129</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=577852&amp;bnefType=all&amp;svcId=SSE000000100" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span><span class="t">의료지원</span> 보건·의료 · 보건복지부</div><h3>5. 노인실명예방사업</h3><div>저소득층 노인에게 안검진 및 개안수술 지원</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 안 검진: 검진신청지역 만 60세 이상 노인(저소득층 노인)
+○ 눈 수술비 지원: 만 60세 이상 노인 중 기초생활수급자, 차상위계층, 한부모가족
+○ 노인 저시력 예방교육: 만 60세 이상 노인, 보건인력</div><b class="k">지원 내용</b><div class="q">○ 지원내용
+ - 안 검진: 시력검사, 굴절검사, 안압검사, 세극등 현미경검사, 안약 처방 및 간단한 치료
+- 눈 수술비 지원: 백내장, 망막질환, 녹내장 등 눈 질환과 관련한 수술 전 검사비 및 수술비의 본인부담금 전액 지원
+※ 지원 제외: 개안수술과 관련 없는 질병 치료비, 간병비, 상급병실료 등 비급여,  한국실명예방재단의 승인 전에 발생한 진료비 등
+○ 노인 저시력 예방교육: 만 60세 이상 노인, 보건인력에 대해 교육 및 상담, 인지도 조사 실시</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지상담센터/129||한국실명예방재단/02-718-1102</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=701248&amp;bnefType=all&amp;svcId=135200000015" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(돌봄)</span> 보호·돌봄 · 보건복지부</div><h3>6. 노인맞춤돌봄서비스</h3><div>65세 이상 국민기초생활수급자, 차상위계층 또는 기초연금수급자에게 돌봄서비스 제공</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 65세 이상 ①국민기초생활수급자, ②차상위계층 또는 ③기초연금수급자로서 유사중복사업 자격에 해당되지 않는 자
+     (다만, 시장･군수･구청장이 서비스가 필요하다고 인정하는 경우 예외적으로 제공 가능)
+   - 독거･조손･고령부부 가구 노인 등 돌봄이 필요한 노인
+   - 신체적 기능 저하, 정신적 어려움(인지저하, 우울감 등) 등으로 돌봄이 필요한 노인
+   - 고독사 및 자살 위험이 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 방문형, 통원형(집단 프로그램) 등의 직접서비스 및 연계서비스 제공
+- 직접서비스: 안전지원, 사회참여, 생활교육, 일상생활지원
+- 연계 서비스(민간후원 자원)
+- 특화서비스
+- 퇴원환자 단기집중 서비스</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청||방문신청||직접입력
+문의: 보건복지상담센터/129</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=757126&amp;bnefType=all&amp;svcId=SSE000000050" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span><span class="t">의료지원</span> 보건·의료 · 질병관리청</div><h3>7. 65세 이상 폐렴구균 국가예방접종사업</h3><div>65세 이상 연령층에게 폐렴구균 23가 다당 백신(PPSV23), 1회 접종 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">65세 이상 연령에서 폐렴구균 23가 다당 백신(PPSV23)을 접종하지 않은 성인 (1961.12.31. 이전 출생자, 2026년 기준)
+   ※ 65세 이상 연령에서 PPSV23 접종했다면 → 추가접종 불필요(비용지원 불가)
+   ※ 65세 미만 연령에서 PPSV23 접종했다면 → 의사와 추가접종 상의 필요</div><b class="k">지원 내용</b><div class="q">○ (지원내용) 폐렴구균 23가 다당 백신(PPSV23), 1회 접종비용 지원
+○ (접종기관) 전국 65세 이상 폐렴구균 국가예방접종사업 위탁의료기관 및 보건소
+     ※ 보건소는 지자체 상황에 따라 예방접종이 어려울 수 있으니, 방문 전 확인 필요
+     ※ 위탁의료기관은 예방접종도우미 누리집(https://nip.kdca.go.kr)에서 확인 가능</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 질병관리청 콜센터/1339</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=746536&amp;bnefType=all&amp;svcId=SD0000016141" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span><span class="t">의료지원</span> 보건·의료 · 보건복지부</div><h3>8. 의료급여 틀니·치과임플란트 지원</h3><div>조건에 해당되는 65세 이상 의료급여 수급자를 대상으로 틀니, 임플란트 급여 적용 등</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 틀니
+ - &#x27;16.7.1.부터 65세 이상 의료급여 수급자로 7년 이내에 중복 수혜 이력이 없는 자.
+   (보건소·건강보험 틀니 기(旣) 수혜자라 하더라도 시술 부위 또는 틀니 종류가 동일하지 않을 경우 의료급여 틀니 등록 가능)
+ - 완전 틀니(레진상,금속상)는 상악(위턱) 또는 하악(아래턱)에 치아가 전혀 없는 어르신
+ - 부분 틀니는 상악(위턱) 또는 하악(아래턱)에 부분 치아결손 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 틀니
+ - (대상자) 65세 이상 의료급여 수급권자
+ - (급여대상) 레진상 완전틀니, 금속상 완전틀니, 클라스프 부분틀니, 사전 임시틀니, 사후 유지관리*
+   * 틀니 장착 후 무상수리는 3개월 이내 6회(진찰료만 부담)까지 가능
+ - (본인부담) 1종 수급권자 5%, 2종 수급권자 15% / 부분 틀니 지대치는 별도 본인 부담(비급여)
+ - (급여횟수) 원칙적으로 7년에 1회 적용
+   * 틀니 제작 도중 병원을 옮기거나, 7년 이내 환자 부주의로 새로 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지상담센터/129</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=746547&amp;bnefType=all&amp;svcId=135200000002" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 질병관리청</div><h3>9. 고혈압·당뇨병 등록관리서비스</h3><div>19시군구 65세 이상 고혈압·당뇨병환자 대상 의료비 정액 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 필수 대상 : 만 65세 이상 일차의료기관을 이용하는 고혈압·당뇨병 환자에게 의료비 지원, 교육 및 알림 상담 서비스 제공
+   - 단, 외국인일 경우 건강보험가입자만 해당
+○ 권고 대상 : 만 30세-64세 고혈압·당뇨병 환자 (교육 및 알림 상담 서비스 제공)
+ * 사업지역(19개 시군구)
+: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시, 남양주시, 안산시(단원구, … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">19개 시군구 65세이상 고혈압당뇨병 환자 대상 의료비 지원 : 진료비 1,000~1,700원/월, 약제비 2,000원/월(질환별) 지원
+* 사업참여지역(19개 시군구) 한정: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시/남양주시/부천시/안산시/하남시, 강원 동해시/홍천군, 전북 진안군
+                                                          전남 목포시/여수시/장성군, 경북 포항시/경주시, 경남 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 해당 지역 보건소/해당 지역 보건소</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999128&amp;bnefType=all&amp;svcId=GMW000000210" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(돌봄)</span><span class="t">서비스(의료)</span> 보건·의료 · 보건복지부</div><h3>10. 노인장기요양보험(장기요양인정)</h3><div>노인성 질병 등이 있는 노인에게 장기요양급여 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 신청 가능 대상
+ - 만 65세 이상 노인 또는 만 65세 미만자 중 치매ㆍ뇌혈관성 질환 등 노인성 질병(시행령 제2조에 정해진 질병)이 있는 자
+ - 만 65세 미만자 중 노인성 질병이 있는 경우 장기요양인정 신청서와 의사소견서(또는 진단서)를 같이 제출하여야 함
+ - 신청인이 신체적, 정신적 사유로 직접 신청할 수 없을 때는 가족, 친족, 그 밖의 이해관계인이 등이 대리 신청 가능</div><b class="k">지원 내용</b><div class="q">○ 장기요양 수급자로 결정될 경우 아래 지원을 받을 수 있음
+○ 지원내용
+ - 장기요양급여는 재가급여, 시설급여, 특별현금급여로 구분되며 이 중 한 가지씩만 이용 가능
+ - 장기요양 1등급 또는 2등급인 수급자는 재가급여 또는 시설급여를 이용할 수 있으며, 3~5등급, 인지지원등급 수급자는 재가급여를 이용할 수 있음
+ - 다만, 3~5등급 수급자는 등급판정위원회로부터 시설급여가 필요한 것으로 인정받은 경우 시설급여를 이용할 수 있음
+○ 재가급여 종류
+ - 주야간 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청||방문신청
+문의: 국민건강보험공단/1577-1000</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999256&amp;bnefType=all&amp;svcId=999000000089" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span><span class="t">의료지원</span> 보건·의료 · 보건복지부</div><h3>11. 노인 무릎인공관절 수술 지원</h3><div>무릎관절증으로 고통받는 저소득 어르신에게 검사비, 진료비 및 수술비 지원</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ (연령) 만 60세 이상
+○ (대상 질환) 건강보험급여 &#x27;인공관절 치환술(무릎관절)&#x27; 인정기준에 준하는 질환자
+○ (소득 기준) 국민기초생활보장법에 따른 수급자 또는 차상위계층, 한부모가족 지원법에 따른 지원대상자</div><b class="k">지원 내용</b><div class="q">○ (수술비 지원액) 한쪽 무릎 기준 120만원 한도 실비 지원
+○ (지원범위) 본인부담금에 해당하는 검사비, 진료비 및 수술비
+○ (지원제외)  간병비, 상급병실료, 선택진료비, 보호자 식대, 무릎인공관절수술과 관련이 없는 검사비, 치료비, 입원료 등, 지원대상자 통보 전 발생한 검사비, 진료비 및 수술비, 통원치료비, 제증명료,  긴급복지의료지원 등 타 기관과의 지원 중복 수령
+○ (중복지원제외) 노인무릎인공관절수술 지원사업의 대상자로서 의료비 지원을 받은 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 노인의료나눔재단/1661-6595</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=701257&amp;bnefType=all&amp;svcId=135200000113" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(돌봄)</span> 행정·안전 · 보건복지부</div><h3>12. 독거노인·장애인 응급안전안심서비스</h3><div>독거노인과 장애인 가정에 화재센서, 활동감지기 및 응급호출기를 설치 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 주민등록상 거주지와 동거자 유무와 상관없이 실제로 혼자 살고 있는 만 65세 이상의 노인
+○ 노인2인 가구 및 조손가구
+○ 장애인 활동 지원 수급자로 독거, 취약가구, 가족의 직장·학교생활 등으로 상시 보호가 필요한 장애인</div><b class="k">지원 내용</b><div class="q">취약한 독거노인 및 장애인을 대상으로 댁내 장비(화재, 활동감지 센서 및 응급호출 버튼 등)를 설치하여 응급상황 발생 시 신속한 대처</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지상담센터/129</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16171&amp;bnefType=all&amp;svcId=WII000000320" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금(융자)</span> 농림축산어업 · 농림축산식품부</div><h3>13. 농지연금</h3><div>고령 농업인의 소유 농지를 담보로 생활자금 지급 (상한액 3백만원/월)</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 대상자:  60세 이상, 영농경력 5년 이상 농업인(은퇴직불형의 경우 65세 이상 79세 이하, 영농경력 10년 이상 농업인)
+○ 대상농지(담보농지):  공부상 지목이 전,답,과수원이면서 실제 영농에 이용중인 농지로 2년 이상 보유(주소지에서 30킬로미터 이내)
+  - 단, 근저당이 설정된 농지는 채권최고액이 담보농지 가격의 100분의 15 미만인 경우 가입 허용
+  - 그 외 &#x27;농지연금 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 농지가격을  평가하여 매월 생활안정자금(월 지급금)을 지원
+ - 월 지급금은 농지가격, 가입연령, 지급방식(기간형, 종신형, 전후후박형, 수시인출형, 경영이양형)에 따라 결정됨</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청||방문신청
+문의: 농지연금 고객상담/1577-7770</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=710143&amp;bnefType=all&amp;svcId=154300000128" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 문화·환경 · 문화체육관광부</div><h3>14. 이야기 할머니 현장 활동 지원</h3><div>여성 어르신이 유아교육기관에 파견유아들에게 우리 옛이야기들을 들려주는 사업</div><div class="m">👤 대상 나이(데이터 기준): 56~74세</div><b class="k">지원 대상</b><div class="q">○ 만 56세에서 74세의 여성 어르신</div><b class="k">지원 내용</b><div class="q">○ 유아교육기관에서 유아들에게 이야기 들려주는 활동비 1회 4만원 지원(연 최대 85회 정도)</div><b class="k">신청 방법 · 문의</b><div class="q">직접입력
+문의: 한국국학진흥원 이야기할머니사업단/054-851-0861||한국국학진흥원 이야기할머니사업단/054-851-0862||한국국학진흥원 이야기할머니사업 … (원문에서 계속)</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999121&amp;bnefType=all&amp;svcId=999000000037" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 보건·의료 · 보건복지부</div><h3>15. 특별현금급여 (가족요양비)</h3><div>천재지변, 신체·정신 등의 사유로 장기요양기관 이용이 어려울 경우 가족요양비 지급</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만 국민(건강보험 적용자 + 의료급여 적용자)으로서 장기 요양등급을 받은 사람 중 아래에 해당하는 사람(※ 노인성 질병 : 치매, 뇌혈관 질환, 파킨슨병 및 관련 질환)
+ - 도서, 벽지 등 장기요양기관이 현저히 부족한 지역으로서 보건복지부장관이 정하여 고시하는 지역에 거주하는 자
+ - 천재지변이나 그 밖에 이와 유사한 사유로 인하여 장기 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 가족요양비 지급액 : 매월 수급자에게 240,450원 지급(&#x27;26년 기준)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 국민건강보험공단/1577-1000</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999169&amp;bnefType=all&amp;svcId=999000000048" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 보건복지부</div><h3>16. 보건소 방문건강관리 서비스</h3><div>건강 취약계층 대상으로 전담인력이 가정 등을 방문하여 건강관리서비스 제공</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">사회·문화·경제적 건강취약계층
+ - (예) 거동불편 65세 이상 독거노인</div><b class="k">지원 내용</b><div class="q">○ 간호사, 물리치료사, 영양사, 운동전문가 등 전문인력이 가정 등을 방문하여 개별 건강문제를 평가하고 운동·영양 상담 등  건강관리서비스 제공</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지상담센터/129</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999137&amp;bnefType=all&amp;svcId=135200000082" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금(감면)</span> 생활안정 · 한국철도공사</div><h3>17. 철도 공공할인 서비스(경로)</h3><div>만65세 이상 어르신 대상으로 철도운임 감면</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">노인복지법에 정한 만 65세 이상 노인</div><b class="k">지원 내용</b><div class="q">1. 할인율
+- KTX (KTX-산천/청룡): 30% 할인(토, 일, 공휴일은 제외)
+- 새마을호(ITX-새마을/마음) : 30% 할인(토, 일, 공휴일은 제외)
+- 무궁화호(누리로) : 30% 할인</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청||직접입력
+문의: 한국철도공사/1588-7788</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000946&amp;bnefType=all&amp;svcId=B55145700001" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(돌봄)</span> 보건·의료 · 보건복지부</div><h3>18. 치매관리 서비스 (치매안심센터)</h3><div>○ 전국 치매안심센터에서 상담 및 등록·관리, 조기검진, 치매쉼터, 자원연계 등 제공</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 지역사회 주민</div><b class="k">지원 내용</b><div class="q">○ 시·군·구 보건소(전국 256개)내 설치된 치매안심센터에서 치매 상담 및 등록·관리, 조기검진, 1:1 사례관리, 치매쉼터(주간보호, 인지·신체활동 프로그램) 운영, 치매환자 가족지원, 관련 서비스 안내 및 제공기관 연계 사업 수행</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 치매상담콜센터/1899-9988</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999168&amp;bnefType=all&amp;svcId=135200000080" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">이용권</span><span class="t c">현금(감면)</span> 보육·교육 · 경찰청</div><h3>19. 고령운전자 교통안전교육 서비스 제공</h3><div>65세 이상 고령운전자를 대상으로 인지지각검사, 야광지팡이 등 교통안전교육 및 용품 제공</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 65세 이상의 개인 한정 또는 부부 특약 자동차 운전보험 가입자로서 인지 지각검사에 합격하고 3년 이내 이수한 교육 수료증 제출한 자</div><b class="k">지원 내용</b><div class="q">○ 고령 운전자 대상으로 ‘노인 특별 교통안전 교육’ 활성화 65세 이상 노인이 도로교통공단에서 실시하는 교통안전교육을 받으면(인지 지각검사 1시간, 교통안전교육 2시간) 2년간 5% 보험료 할인
+○ 노인 보행자에 대한 시인성 제고를 위한 야광지팡이 등 맞춤형 안전용품 제작 배포</div><b class="k">신청 방법 · 문의</b><div class="q">기타 온라인신청
+문의: 도로교통공단 안전운전 통합민원/1577-1120</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=761843&amp;bnefType=all&amp;svcId=SD0000015528" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(돌봄)</span><span class="t">의료지원</span> 생활안정 · 보건복지부</div><h3>20. 재가급여</h3><div>장기요양원이 수급자 가정을 방문하여 신체활동, 가사, 목욕, 간호 등 서비스 제공</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~5등급을 받은 수급자</div><b class="k">지원 내용</b><div class="q">○ 장기 요양요원이 수급자의 가정을 방문하여 신체활동, 가사활동 지원, 목욕, 간호 서비스 제공(방문요양, 방문목욕, 방문간호)
+○ 장기요양기관에서 수급자의 신체활동 지원 및 심신기능의 유지 향상을 위하여 교육훈련을 제공(주야간보호, 단기보호)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 국민건강보험공단/1577-1000</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716770&amp;bnefType=all&amp;svcId=SSE000000020" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bx">사는 지역의 시·군·구 혜택까지 보려면 → <a href="https://byejun.github.io/maeil-jiwon/?age=65" target="_blank" rel="noopener">맞춤 지원금 찾기</a></div>
+<p style="font-size:14px;color:#555;line-height:1.6">출처: 행정안전부_대한민국 공공서비스(혜택) 정보 (공공데이터포털) · 이용허락범위 제한 없음. 이 글은 개인이 운영하는 정보 모음이며 행정안전부·정부24·각 기관과 관련이 없어요. 내용이 길면 앞부분만 싣고 원문 링크를 붙였어요.</p>
