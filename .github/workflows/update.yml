@@ -47,6 +47,14 @@ jobs:
         with:
           path: site/data
           key: data-${{ github.run_id }}
+      - name: PC가 올린 데이터로 대신하기 (수집 실패 시)
+        if: steps.collect.outcome != 'success'
+        run: |
+          if git fetch -q --depth=1 origin data; then
+            rm -rf site/data && mkdir -p site/data
+            git archive FETCH_HEAD | tar -x -C site/data
+            echo "data 브랜치 데이터 사용: $(head -c 120 site/data/index.json)"
+          fi
       - name: 데이터 확인
         run: test -f site/data/index.json
       - uses: actions/configure-pages@v5
