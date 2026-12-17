@@ -21,18 +21,69 @@ def personal(x):
     return "개인" in x["users"] or "가구" in x["users"]
 
 
+def senior(x):
+    return bool(x["ageFrom"]) and 55 <= x["ageFrom"] <= 70 and personal(x)
+
+
+NAT_NOTE = ("사는 지역(시·군·구)에서 따로 주는 혜택은 검색 페이지에서 지역을 고르면 함께 볼 수 있어요.")
 TOPICS = {
     "senior_national": {
         "title": "60세·65세 이상 어르신이 받을 수 있는 전국 공통 혜택 {n}가지 (많이 찾는 순)",
         "labels": ["어르신 혜택", "전국 공통", "주제별 정리"],
         "intro": "정부 부처와 전국 단위 공공기관이 운영하는 혜택 가운데, 공공데이터에 <b>대상 나이가 55~70세 이상부터</b>로 "
-                 "등록된 개인·가구 대상 혜택을 많이 찾는 순서로 골랐어요. 사는 지역(시·군·구)에서 따로 주는 혜택은 "
-                 "검색 페이지에서 지역을 고르면 함께 볼 수 있어요.",
-        "pick": lambda x: x["sido"] == "전국" and x["ageFrom"] and 55 <= x["ageFrom"] <= 70 and personal(x),
-        "limit": 20,
+                 "등록된 개인·가구 대상 혜택을 많이 찾는 순서로 골랐어요. " + NAT_NOTE,
+        "pick": lambda x: x["sido"] == "전국" and senior(x),
         "search": "?age=65",
     },
 }
+
+# 전국 공통 분야별 주제 (공공데이터의 '서비스분야'·'사용자구분' 값 그대로 골라요)
+for slug, name, label, pick, search in [
+    ("smallbiz_national", "소상공인이 받을 수 있는 전국 공통 지원", "소상공인",
+     lambda x: "소상공인" in x["users"], "?users=s"),
+    ("jobs_national", "일자리·창업 관련 전국 공통 지원", "일자리·창업",
+     lambda x: x["field"] == "고용·창업" and personal(x), "?field=고용·창업"),
+    ("housing_national", "주거·자립 관련 전국 공통 지원", "주거",
+     lambda x: x["field"] == "주거·자립" and personal(x), "?field=주거·자립"),
+    ("health_national", "보건·의료 관련 전국 공통 지원", "보건·의료",
+     lambda x: x["field"] == "보건·의료" and personal(x), "?field=보건·의료"),
+    ("farm_national", "농업·어업·축산업인을 위한 전국 공통 지원", "농림축산어업",
+     lambda x: x["field"] == "농림축산어업" and personal(x), "?field=농림축산어업"),
+    ("birth_national", "임신·출산 관련 전국 공통 지원", "임신·출산",
+     lambda x: x["field"] == "임신·출산" and personal(x), "?field=임신·출산"),
+]:
+    TOPICS[slug] = {
+        "title": name + " {n}가지 (많이 찾는 순)",
+        "labels": [label, "전국 공통", "주제별 정리"],
+        "intro": f"정부 부처와 전국 단위 공공기관이 운영하는 혜택 가운데 공공데이터에서 <b>{E(label)}</b>에 해당하는 것을 "
+                 "많이 찾는 순서로 골랐어요. " + NAT_NOTE,
+        "pick": (lambda p: lambda x: x["sido"] == "전국" and p(x))(pick),
+        "search": search,
+    }
+
+# 시·도별 어르신 혜택 (담당 기관이 그 시·도와 시·군·구인 혜택)
+SIDO_NAME = {"서울": "서울", "경기": "경기", "인천": "인천", "강원": "강원", "충북": "충북", "충남": "충남",
+             "대전": "대전", "세종": "세종", "전북": "전북", "전남광주": "전남·광주", "경북": "경북", "대구": "대구",
+             "경남": "경남", "부산": "부산", "울산": "울산", "제주": "제주"}
+for sido, nm in SIDO_NAME.items():
+    TOPICS[f"senior_{sido}"] = {
+        "title": nm + " 어르신(60·65세 이상)이 받을 수 있는 지역 혜택 {n}가지 (많이 찾는 순)",
+        "labels": ["어르신 혜택", nm, "지역별 정리"],
+        "intro": f"<b>{E(nm)}</b>와 그 안의 시·군·구, 지역 공공기관이 운영하는 혜택 가운데 공공데이터에 "
+                 "<b>대상 나이가 55~70세 이상부터</b>로 등록된 개인·가구 대상 혜택을 많이 찾는 순서로 골랐어요. "
+                 "시·군·구 혜택은 그 지역에 사는 분만 받을 수 있는 경우가 많으니 담당 기관을 꼭 확인해 주세요. "
+                 "전국 공통 혜택은 따로 정리한 글과 검색 페이지에서 볼 수 있어요.",
+        "pick": (lambda s: lambda x: x["sido"] == s and senior(x))(sido),
+        "search": f"?sido={sido}&age=65",
+    }
+
+# 매주 올릴 순서 (전국 분야별 ↔ 지역별 번갈아). 다 돌면 처음부터 (그때는 데이터가 바뀌어 있어요).
+ROTATION = ["smallbiz_national", "senior_충북", "jobs_national", "senior_충남", "housing_national",
+            "senior_경기", "health_national", "senior_서울", "farm_national", "senior_전북",
+            "birth_national", "senior_경북", "senior_전남광주", "senior_경남", "senior_강원",
+            "senior_부산", "senior_인천", "senior_대구", "senior_대전", "senior_울산", "senior_세종",
+            "senior_제주", "senior_national"]
+MIN_ITEMS = 5
 
 STYLE = """<style>
 .bf{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;padding:12px 16px;margin:14px 0;background:#fff;font-size:17px;line-height:1.65}
@@ -65,7 +116,7 @@ def main(slug):
     t = TOPICS[slug]
     idx = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
     items = [dict(zip(idx["fields"], r)) for r in idx["items"]]
-    picked = [x for x in items if t["pick"](x)][: t["limit"]]
+    picked = [x for x in items if t["pick"](x)][: t.get("limit", 20)]
     shards = {}
 
     def detail(sid):
@@ -107,6 +158,7 @@ def main(slug):
         f'<title>{E(title)}</title></head><body style="max-width:760px;margin:0 auto;padding:12px;font-family:Malgun Gothic,sans-serif">'
         f'<h1 style="font-size:24px">{E(title)}</h1>{body}</body></html>', encoding="utf-8")
     print(title, f"({len(body)//1024}KB)")
+    return len(picked)
 
 
 if __name__ == "__main__":
