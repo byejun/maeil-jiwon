@@ -1,0 +1,62 @@
+name: 매일 혜택 갱신
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 매일 06:00 (한국시간)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      # 데이터는 저장소에 넣지 않고(용량), 마지막으로 성공한 데이터를 캐시에 보관해요.
+      - name: 지난 데이터 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: site/data
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+      - name: 혜택 수집
+        id: collect
+        continue-on-error: true   # 공공데이터포털 접속이 막혀도 지난 데이터로 페이지는 유지
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          TZ: Asia/Seoul
+        run: python -u collect.py
+      - name: 새 데이터 보관
+        if: steps.collect.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: site/data
+          key: data-${{ github.run_id }}
+      - name: 데이터 확인
+        run: test -f site/data/index.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: 수집 실패 알림
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::혜택 수집 실패 — 지난 데이터로 페이지를 유지했어요"
+          exit 1
