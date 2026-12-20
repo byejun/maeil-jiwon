@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # 수집 성공 시 data 브랜치 갱신(클라우드 예약 작업이 글 만들 때 씀)
   pages: write
   id-token: write
 
@@ -47,6 +47,13 @@ jobs:
         with:
           path: site/data
           key: data-${{ github.run_id }}
+      - name: data 브랜치 갱신 (클라우드 글 작성용)
+        if: steps.collect.outcome == 'success'
+        run: |
+          tmp=$(mktemp -d) && cp -r site/data/. "$tmp"
+          cd "$tmp" && git init -q -b data && git add .
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "데이터 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
       - name: PC가 올린 데이터로 대신하기 (수집 실패 시)
         if: steps.collect.outcome != 'success'
         run: |
