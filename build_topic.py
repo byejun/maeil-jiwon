@@ -85,6 +85,16 @@ ROTATION = ["smallbiz_national", "senior_충북", "jobs_national", "senior_충�
             "senior_제주", "senior_national"]
 MIN_ITEMS = 5
 
+# 글 주소(퍼머링크)에 쓸 시·도 영문 이름
+SIDO_EN = {"서울": "seoul", "경기": "gyeonggi", "인천": "incheon", "강원": "gangwon", "충북": "chungbuk", "충남": "chungnam",
+           "대전": "daejeon", "세종": "sejong", "전북": "jeonbuk", "전남광주": "jeonnam-gwangju", "경북": "gyeongbuk",
+           "대구": "daegu", "경남": "gyeongnam", "부산": "busan", "울산": "ulsan", "제주": "jeju"}
+
+
+def permalink(slug):
+    kind, area = slug.split("_", 1)
+    return f"{kind}-benefits-{SIDO_EN.get(area, area)}"
+
 STYLE = """<style>
 .bf{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;padding:12px 16px;margin:14px 0;background:#fff;font-size:17px;line-height:1.65}
 .bf h3{margin:2px 0 6px;font-size:21px;line-height:1.4}.bf .m{font-size:15px;color:#555}
@@ -101,6 +111,24 @@ STYLE = """<style>
 def cut(t, n):
     t = "\n".join(l.rstrip() for l in (t or "").strip().splitlines() if l.strip())   # 빈 줄만 줄여요
     return (t[:n].rstrip() + " … (원문에서 계속)") if len(t) > n else t
+
+
+def search_desc(text, limit=150):
+    """블로거 '검색 설명'에 넣을 문장. 블로거가 150바이트(한글 약 50자)까지만 저장해서 길면 단어 단위로 줄여요."""
+    text = " ".join(text.split())
+    while len(text.encode("utf-8")) > limit:
+        text = text.rsplit(" ", 1)[0] if " " in text else text[:-1]
+    return text.rstrip(" ,·")
+
+
+def topic_desc(title, names, limit=150):
+    """주제 글 검색 설명. 혜택 이름은 잘리지 않게 통째로 들어가는 것만 3개까지 붙여요."""
+    head = title.rsplit(" (", 1)[0]   # 끝의 "(많이 찾는 순)"만 떼요
+    used = []
+    for n in names:
+        if len(used) < 3 and len(f"{head}: {', '.join(used + [n])} 등".encode("utf-8")) <= limit:
+            used.append(n)
+    return f"{head}: {', '.join(used)} 등" if used else search_desc(head, limit)
 
 
 def age_text(x):
@@ -152,7 +180,10 @@ def main(slug):
     OUT.mkdir(exist_ok=True)
     body = "\n".join(p)
     (OUT / f"topic_{slug}.html").write_text(body, encoding="utf-8")
-    (OUT / f"topic_{slug}.json").write_text(json.dumps({"title": title, "labels": t["labels"], "count": len(picked)}, ensure_ascii=False), encoding="utf-8")
+    (OUT / f"topic_{slug}.json").write_text(json.dumps(
+        {"title": title, "labels": t["labels"], "count": len(picked), "permalink": permalink(slug),
+         "description": topic_desc(title, [x["name"] for x in picked])},
+        ensure_ascii=False), encoding="utf-8")
     (OUT / f"preview_{slug}.html").write_text(
         f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<title>{E(title)}</title></head><body style="max-width:760px;margin:0 auto;padding:12px;font-family:Malgun Gothic,sans-serif">'
