@@ -43,6 +43,7 @@ def main():
             path = build_topic.OUT / f"topic_{s}.html"
             raw = path.read_bytes()
             result(ok=True, skip=False, slug=s, title=meta["title"], labels=meta["labels"], count=meta["count"],
+                   description=meta["description"], permalink=meta["permalink"],
                    data_updated=updated, body_path=str(path), body_bytes=len(raw), body_sha256=hashlib.sha256(raw).hexdigest())
         print(f"{s}: 혜택이 {build_topic.MIN_ITEMS}개 미만이라 건너뛰어요", flush=True)
     result(ok=True, skip=True, reason="올릴 수 있는 주제가 없어요")
@@ -56,6 +57,7 @@ def detail():
     path = build_topic.OUT / f"detail_{meta['id']}.html"
     raw = path.read_bytes()
     result(ok=True, skip=False, id=meta["id"], title=meta["title"], labels=meta["labels"], sections=meta["sections"],
+           description=meta["description"],
            data_updated=updated, body_path=str(path), body_bytes=len(raw), body_sha256=hashlib.sha256(raw).hexdigest())
 
 

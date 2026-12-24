@@ -11,7 +11,7 @@ import sys
 import zlib
 from pathlib import Path
 
-from build_topic import DATA, OUT, SEARCH_URL, STYLE, E, age_text, personal
+from build_topic import DATA, OUT, SEARCH_URL, STYLE, E, age_text, personal, search_desc
 
 ROOT = Path(__file__).resolve().parent
 LOG = ROOT / "posted_details.json"
@@ -70,7 +70,8 @@ def build(idx, x, d):
     body = "\n".join(p)
     OUT.mkdir(exist_ok=True)
     (OUT / f"detail_{x['id']}.html").write_text(body, encoding="utf-8")
-    meta = {"id": x["id"], "name": name, "title": title, "labels": labels, "sections": sum(1 for k, _ in SECTIONS if (d.get(k) or "").strip())}
+    meta = {"id": x["id"], "name": name, "title": title, "labels": labels,
+            "description": search_desc(f"{name} 지원 대상, 선정 기준, 지원 내용, 신청 방법 정리. {x['org']} 운영."), "sections": sum(1 for k, _ in SECTIONS if (d.get(k) or "").strip())}
     (OUT / f"detail_{x['id']}.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     return meta
 
