@@ -11,7 +11,7 @@ import sys
 import zlib
 from pathlib import Path
 
-from build_topic import (DATA, OUT, SEARCH_URL, SHARE, STYLE, E, contact, due_html, footer, lead, mark, personal,
+from build_topic import (DATA, OUT, MORE, SEARCH_URL, SHARE, STYLE, E, contact, due_html, footer, lead, mark, personal,
                          search_desc, tidy, way)
 
 ROOT = Path(__file__).resolve().parent
@@ -65,7 +65,7 @@ def build(idx, x, d):
     head = f"{name} 대상" if name.endswith("지원") else f"{name} 지원 대상"   # '지원 지원 대상'이 되지 않게
     title = f"{head}·내용·신청 방법 정리"
     labels = ["혜택 상세", x["field"] or "기타", "전국 공통"]
-    p = [STYLE + f'<div class="jw"><div class="sum">{E(lead(x) or name)}</div><div class="tb">']
+    p = [STYLE + f'<div class="jw"><div class="sum">{E(lead(x) or name)}</div>{MORE}<div class="tb">']
     for label, v in [("신청 기간", due_html(d)), ("신청 방법", E(way(d))), ("접수", E(tidy(d["접수"]))), ("문의", contact(d, 2))]:
         if v:
             p.append(f'<div class="r"><b class="k">{label}</b><div>{v}</div></div>')
