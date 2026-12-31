@@ -1,13 +1,15 @@
 """주제별 정리 글(블로거용 HTML)을 만들어요.
 
-- 혜택 내용은 공공데이터 원문 그대로 옮겨요. 길면 앞부분만 싣고 '원문에서 계속'으로 이어요(고쳐 쓰지 않아요).
+- 혜택 이름·한 줄 설명·신청 기간만 먼저 보이고, 누르면 원문이 펼쳐져요. 내용은 공공데이터 원문 그대로예요(고쳐 쓰지 않아요).
 - 결과: out/topic_<slug>.html (본문), out/topic_<slug>.json (제목·라벨)
 사용: python build_topic.py senior_national
 """
 import html
 import json
+import re
 import sys
 import zlib
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -95,22 +97,88 @@ def permalink(slug):
     kind, area = slug.split("_", 1)
     return f"{kind}-benefits-{SIDO_EN.get(area, area)}"
 
-STYLE = """<style>
-.bf{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;padding:12px 16px;margin:14px 0;background:#fff;font-size:17px;line-height:1.65}
-.bf h3{margin:2px 0 6px;font-size:21px;line-height:1.4}.bf .m{font-size:15px;color:#555}
-.bf .t{display:inline-block;font-size:14px;font-weight:bold;padding:1px 8px;border-radius:6px;background:#e6f4f1;color:#0f766e;margin-right:4px}
-.bf .t.c{background:#fff1e0;color:#b45309}.bf b.k{display:block;margin-top:8px;color:#333}
-.bf .q{white-space:pre-wrap;background:#f8faf9;border-radius:8px;padding:8px 10px;margin-top:2px}
-.bf a.g{display:inline-block;margin-top:10px;padding:9px 16px;border-radius:8px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold}
-.bx{border:1px solid #d9dee5;border-radius:10px;padding:14px 16px;margin:0 0 16px;background:#f4f8f7;font-size:17px;line-height:1.7}
-.wn{border:1px solid #f0e2a0;border-radius:10px;padding:10px 14px;background:#fffbe6;font-size:15px;line-height:1.6;margin:0 0 16px}
-.sb{display:inline-block;padding:12px 20px;border-radius:10px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold;font-size:18px}
-</style>"""
+STYLE = """<style>.jw *{box-sizing:border-box}.jw{font-size:17px;line-height:1.6;color:#222;word-break:keep-all;overflow-wrap:anywhere}
+.jw h2{font-size:21px;line-height:1.4;margin:28px 0 8px}.jw .sum{background:#eef7f5;border-radius:12px;padding:14px 16px;font-size:19px;line-height:1.5;font-weight:bold}
+.jw .nt{font-size:15px;color:#555;margin:10px 2px}.jw .tb{border-top:2px solid #0f766e;margin-top:14px}
+.jw .r{display:flex;gap:10px;padding:10px 2px;border-bottom:1px solid #e3e7ec}.jw .r b.k{flex:0 0 78px;color:#0f766e}.jw .r div{flex:1;min-width:0;white-space:pre-line}
+.jw .q{white-space:pre-line}.jw .q b{color:#b3400a;white-space:nowrap}.jw a.tel{color:#0f5fbf;font-weight:bold;white-space:nowrap}.jw .end{display:block;color:#c62828;font-weight:bold;font-size:15.5px}
+.jw details.mo{margin-top:6px}.jw details.mo summary{color:#0f766e;font-weight:bold;cursor:pointer;padding:8px 0}
+.jw .it{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;margin:10px 0;padding:0 14px;background:#fff}
+.jw .it>summary{cursor:pointer;padding:12px 0;list-style:none}.jw .it>summary::-webkit-details-marker{display:none}
+.jw .it h3{margin:0;font-size:19px;line-height:1.4}.jw .it .d{display:block;font-size:16px;color:#333;margin-top:2px}.jw .it .w{display:block;font-size:15.5px;color:#0f766e;font-weight:bold;margin-top:4px}
+.jw .it>summary:after{content:"조건·금액 보기 ▼";display:block;font-size:15px;color:#555;margin-top:4px}.jw .it[open]>summary:after{content:"접기 ▲"}
+.jw .it .k2{display:block;margin-top:12px;color:#0f766e}.jw .it .btn{margin-bottom:14px}
+.jw .btn{display:block;width:100%;text-align:center;background:#0f766e;color:#fff!important;text-decoration:none!important;font-weight:bold;font-size:17px;border:2px solid #0f766e;border-radius:10px;padding:12px;margin:12px 0;cursor:pointer}
+.jw .btn.s{background:#fff;color:#0f766e!important}.jw .ft{font-size:14px;color:#555;background:#f7f7f7;border-radius:10px;padding:12px 14px;margin-top:24px}</style>"""
+
+# 휴대폰은 공유 창(카톡 등)을 열고, 안 되는 곳은 주소를 복사해요 (공공일자리 글과 같은 버튼)
+SHARE = """<button class="btn s" type="button" onclick="var b=this,u=location.href.split('#')[0].split('?')[0];if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='주소를 복사했어요. 카톡에 붙여 넣어 주세요'})}">필요한 분께 이 글 보내기</button>"""
+
+KST = timezone(timedelta(hours=9))
+WAY = {"기타 온라인신청": "온라인", "정부24온라인신청": "온라인(정부24)", "방문신청": "방문",
+       "직접입력": "그 밖의 방법(원문 확인)", "신청불필요": "신청 불필요"}
+_N = r"\d[\d,.]*"
+MONEY = re.compile(rf"(?:{_N}\s?[천백만억]*\s?[~∼-]\s?)?{_N}\s?(?:억\s?(?:{_N}\s?)?)?[천백만]*\s?원|{_N}\s?%p?(?:\s?[~∼-]\s?{_N}\s?%p?)?")
+PHONE = re.compile(r"(?<![\d-])(?:0\d{1,2}-\d{3,4}-\d{4}|1\d{3}-\d{4}|1\d{2,3})(?![\d-])")
+RANGE = re.compile(r"\s*(20\d\d)\s*[.-]\s*(\d{1,2})\s*[.-]\s*(\d{1,2})\.?\s*[~∼]\s*(20\d\d)\s*[.-]\s*(\d{1,2})\s*[.-]\s*(\d{1,2})\.?\s*")
 
 
-def cut(t, n):
-    t = "\n".join(l.rstrip() for l in (t or "").strip().splitlines() if l.strip())   # 빈 줄만 줄여요
-    return (t[:n].rstrip() + " … (원문에서 계속)") if len(t) > n else t
+def tidy(t):
+    """빈 줄과 줄 끝 공백만 없애요. 글자는 그대로예요."""
+    return "\n".join(l.rstrip() for l in (t or "").strip().splitlines() if l.strip())
+
+
+def mark(t):
+    """원문은 그대로 두고 금액·비율만 굵게 보여요."""
+    return MONEY.sub(lambda m: f"<b>{m[0]}</b>", E(t))
+
+
+def lead(x):
+    """한 줄 설명(원문). '상동'처럼 뜻이 없는 값은 쓰지 않아요."""
+    t = re.sub(r"^[\s\-○ㅇ∙·*]+", "", x["summary"] or "")
+    return t if len(t) >= 8 else ""
+
+
+def way(d):
+    return ", ".join(dict.fromkeys(WAY.get(v, v) for v in d["방법"].split("||") if v))
+
+
+def expired(due, today=None):
+    """기간이 날짜 하나로 적혀 있고 이미 지났을 때만 True."""
+    m = RANGE.fullmatch(due or "")
+    if not m:
+        return False
+    try:
+        return date(*map(int, m.groups()[3:])) < (today or datetime.now(KST).date())
+    except ValueError:
+        return False
+
+
+def due_html(d):
+    t = E(re.sub(r"(?<=\S)[ \t]*○", "\n○", tidy(d["기한"])))
+    return t + ('<span class="end">데이터에 적힌 신청 기간은 지났어요. 다음 기간은 문의처에 확인하세요.</span>' if expired(d["기한"]) else "")
+
+
+def contact(d, limit=0):
+    """'기관/전화번호||…' → 줄마다 기관과 누르면 걸리는 전화번호"""
+    out = []
+    for v in dict.fromkeys(tidy(d["문의"]).split("||")):
+        name, _, num = v.rpartition("/")
+        if name and PHONE.fullmatch(num.strip()):
+            n = num.strip()
+            out.append(f'{E(name)} <a class="tel" href="tel:{n.replace("-", "")}">{n}</a>')
+        elif v.strip():
+            out.append(E(v))
+    if limit and len(out) > limit + 1:
+        return ("\n".join(out[:limit]) + f'<details class="mo"><summary>문의처 {len(out) - limit}곳 더 보기</summary>'
+                + "\n".join(out[limit:]) + "</details>")
+    return "\n".join(out)
+
+
+def footer(idx, extra=""):
+    return (f'<div class="ft">출처: {E(idx["source"])} · 이용허락범위 제한 없음<br>{extra}'
+            '이 글은 개인이 운영하는 정보 모음이며 행정안전부·정부24·각 기관과 관련이 없어요. '
+            '실제로 받을 수 있는지와 금액·기간은 담당 기관이 판단해요.</div></div>')
 
 
 def search_desc(text, limit=150):
@@ -131,15 +199,6 @@ def topic_desc(title, names, limit=150):
     return f"{head}: {', '.join(used)} 등" if used else search_desc(head, limit)
 
 
-def age_text(x):
-    a, b = x["ageFrom"], x["ageTo"]
-    if a and (b is None or b >= 100):
-        return f"{a}세 이상"
-    if a and b:
-        return f"{a}~{b}세"
-    return ""
-
-
 def main(slug):
     t = TOPICS[slug]
     idx = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
@@ -155,28 +214,25 @@ def main(slug):
 
     title = t["title"].format(n=len(picked))
     search = SEARCH_URL + t["search"]
-    p = [STYLE,
-         f'<div class="bx">{t["intro"]}<br><br><a class="sb" href="{E(search)}" target="_blank" rel="noopener">🔎 내 나이·지역으로 맞춤 혜택 찾기</a></div>',
-         f'<div class="wn">⚠️ 아래 내용은 공공데이터({E(idx["source"])}) 원문을 그대로 옮긴 거예요. '
-         f'실제로 받을 수 있는지와 금액·기간은 담당 기관이 판단하니, <b>신청 전에 꼭 원문과 문의처로 확인</b>해 주세요. '
-         f'({E(idx["updated"][:10])} 기준)</div>']
+    p = [STYLE + f'''<div class="jw"><div class="nt">혜택을 누르면 조건과 금액이 펼쳐져요. {E(idx["updated"][:10])} 공공데이터 원문이니 신청 전에 문의처로 꼭 확인하세요.</div>''']
     for i, x in enumerate(picked, 1):
         d = detail(x["id"])
-        tags = "".join(f'<span class="t{" c" if s.startswith("현금") else ""}">{E(s)}</span>' for s in (x["stype"] or "기타").split("||"))
-        p.append(f'<div class="bf"><div class="m">{tags} {E(x["field"])} · {E(x["org"])}</div>'
-                 f'<h3>{i}. {E(x["name"])}</h3>'
-                 + (f'<div>{E(x["summary"])}</div>' if x["summary"] else "")
-                 + (f'<div class="m">👤 대상 나이(데이터 기준): {E(age_text(x))}</div>' if age_text(x) else "")
-                 + (f'<b class="k">지원 대상</b><div class="q">{E(cut(d["대상"], 220))}</div>' if d["대상"] else "")
-                 + (f'<b class="k">지원 내용</b><div class="q">{E(cut(d["내용"], 260))}</div>' if d["내용"] else "")
-                 + (f'<b class="k">신청 방법 · 문의</b><div class="q">{E(cut(d["방법"], 120))}'
-                    + (f'\n문의: {E(cut(d["문의"], 80))}' if d["문의"] else "") + '</div>')
-                 + (f'<a class="g" href="{E(d["url"])}" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a>' if d["url"] else "")
-                 + '</div>')
-    p.append(f'<div class="bx">사는 지역의 시·군·구 혜택까지 보려면 → <a href="{E(search)}" target="_blank" rel="noopener">맞춤 지원금 찾기</a></div>')
-    p.append(f'<p style="font-size:14px;color:#555;line-height:1.6">출처: {E(idx["source"])} · 이용허락범위 제한 없음. '
-             '이 글은 개인이 운영하는 정보 모음이며 행정안전부·정부24·각 기관과 관련이 없어요. '
-             '내용이 길면 앞부분만 싣고 원문 링크를 붙였어요.</p>')
+        due = tidy(d["기한"])
+        when = ("언제든 신청" if due == "상시신청" else "신청 기간 지남" if expired(due)
+                else due if 2 <= len(due) <= 24 and "\n" not in due else "신청 기간은 눌러서 확인")
+        def block(name, body):
+            return f'<b class="k2">{name}</b><div class="q">{body}</div>' if body else ""
+        p.append(f'<details class="it"><summary><h3>{i}. {E(x["name"])}</h3>'
+                 + (f'<span class="d">{E(lead(x))}</span>' if lead(x) else "")
+                 + f'<span class="w">{E(when)} · {E(way(d))}</span></summary>'
+                 + block("누가 받나요", mark(tidy(d["대상"])))
+                 + block("무엇을 받나요", mark(tidy(d["내용"])))
+                 + block("신청 기간", due_html(d))
+                 + block("문의", contact(d))
+                 + (f'<a class="btn" href="{E(d["url"])}" target="_blank" rel="noopener">정부 원문에서 확인하기</a>' if d["url"] else "")
+                 + '</details>')
+    p.append(f'<h2>내 조건에 맞는 혜택 찾기</h2><a class="btn" href="{E(search)}" target="_blank" rel="noopener">내 나이·지역으로 찾아보기</a>{SHARE}')
+    p.append(footer(idx, f'고른 기준: {t["intro"]}<br>'))
     OUT.mkdir(exist_ok=True)
     body = "\n".join(p)
     (OUT / f"topic_{slug}.html").write_text(body, encoding="utf-8")
