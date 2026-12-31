@@ -112,6 +112,9 @@ STYLE = """<style>.jw *{box-sizing:border-box}.jw{font-size:17px;line-height:1.6
 .jw .btn{display:block;width:100%;text-align:center;background:#0f766e;color:#fff!important;text-decoration:none!important;font-weight:bold;font-size:17px;border:2px solid #0f766e;border-radius:10px;padding:12px;margin:12px 0;cursor:pointer}
 .jw .btn.s{background:#fff;color:#0f766e!important}.jw .ft{font-size:14px;color:#555;background:#f7f7f7;border-radius:10px;padding:12px 14px;margin-top:24px}</style>"""
 
+# 블로그 첫 화면 미리보기는 여기까지만 보여요 (태그가 사라져 한 줄로 이어지니 핵심 한 줄만 앞에 둬요)
+MORE = '</div>\n<!--more-->\n<div class="jw">'
+
 # 휴대폰은 공유 창(카톡 등)을 열고, 안 되는 곳은 주소를 복사해요 (공공일자리 글과 같은 버튼)
 SHARE = """<button class="btn s" type="button" onclick="var b=this,u=location.href.split('#')[0].split('?')[0];if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='주소를 복사했어요. 카톡에 붙여 넣어 주세요'})}">필요한 분께 이 글 보내기</button>"""
 
@@ -215,7 +218,8 @@ def main(slug):
 
     title = t["title"].format(n=len(picked))
     search = SEARCH_URL + t["search"]
-    p = [STYLE + f'''<div class="jw"><div class="nt">혜택을 누르면 조건과 금액이 펼쳐져요. {E(idx["updated"][:10])} 공공데이터 원문이니 신청 전에 문의처로 꼭 확인하세요.</div>''']
+    first = ", ".join(x["name"] for x in picked[:3])
+    p = [STYLE + f'''<div class="jw"><div class="sum">{E(first)} 등 {len(picked)}가지</div>{MORE}<div class="nt">혜택을 누르면 조건과 금액이 펼쳐져요. {E(idx["updated"][:10])} 공공데이터 원문이니 신청 전에 문의처로 꼭 확인하세요.</div>''']
     for i, x in enumerate(picked, 1):
         d = detail(x["id"])
         due = tidy(d["기한"])
