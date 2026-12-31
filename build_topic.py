@@ -97,6 +97,7 @@ def permalink(slug):
     kind, area = slug.split("_", 1)
     return f"{kind}-benefits-{SIDO_EN.get(area, area)}"
 
+# content 안에는 한글·영문·+- 만 써요. 블로거가 ·▲▼ 같은 기호를 &#183; 같은 코드로 바꿔 화면에 그대로 보여요.
 STYLE = """<style>.jw *{box-sizing:border-box}.jw{font-size:17px;line-height:1.6;color:#222;word-break:keep-all;overflow-wrap:anywhere}
 .jw h2{font-size:21px;line-height:1.4;margin:28px 0 8px}.jw .sum{background:#eef7f5;border-radius:12px;padding:14px 16px;font-size:19px;line-height:1.5;font-weight:bold}
 .jw .nt{font-size:15px;color:#555;margin:10px 2px}.jw .tb{border-top:2px solid #0f766e;margin-top:14px}
@@ -106,7 +107,7 @@ STYLE = """<style>.jw *{box-sizing:border-box}.jw{font-size:17px;line-height:1.6
 .jw .it{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;margin:10px 0;padding:0 14px;background:#fff}
 .jw .it>summary{cursor:pointer;padding:12px 0;list-style:none}.jw .it>summary::-webkit-details-marker{display:none}
 .jw .it h3{margin:0;color:#222;font-size:19px;line-height:1.4}.jw .it .d{display:block;font-size:16px;color:#333;margin-top:2px}.jw .it .w{display:block;font-size:15.5px;color:#0f766e;font-weight:bold;margin-top:4px}
-.jw .it>summary:after{content:"+ 조건·금액 보기";display:block;font-size:15px;color:#555;margin-top:4px}.jw .it[open]>summary:after{content:"- 접기"}
+.jw .it>summary:after{content:"+ 조건과 금액 보기";display:block;font-size:15px;color:#555;margin-top:4px}.jw .it[open]>summary:after{content:"- 접기"}
 .jw .it .k2{display:block;margin-top:12px;color:#0f766e}.jw .it .btn{margin-bottom:14px}
 .jw .btn{display:block;width:100%;text-align:center;background:#0f766e;color:#fff!important;text-decoration:none!important;font-weight:bold;font-size:17px;border:2px solid #0f766e;border-radius:10px;padding:12px;margin:12px 0;cursor:pointer}
 .jw .btn.s{background:#fff;color:#0f766e!important}.jw .ft{font-size:14px;color:#555;background:#f7f7f7;border-radius:10px;padding:12px 14px;margin-top:24px}</style>"""
