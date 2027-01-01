@@ -129,6 +129,7 @@ function fillCity(){
 }
 const bit=(x,i)=>x.cond[B(i)]==="1";
 function group(x,codes,none,sel){           // 이 묶음에서 대상을 정해 둔 혜택인지
+  if(!sel.size)return true;                                        // 고르지 않은 묶음으로는 거르지 않음
   if(!codes.some(([c])=>bit(x,+c))&&!bit(x,none))return true;   // 묶음 조건 없음
   if(bit(x,none))return true;                                      // '해당사항 없음'도 대상
   return [...sel].some(c=>bit(x,+c));
