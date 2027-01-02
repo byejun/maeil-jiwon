@@ -1,0 +1,133 @@
+<style>
+.bf{border:1px solid #d9dee5;border-left:6px solid #0f766e;border-radius:10px;padding:12px 16px;margin:14px 0;background:#fff;font-size:17px;line-height:1.65}
+.bf h3{margin:2px 0 6px;font-size:21px;line-height:1.4}.bf .m{font-size:15px;color:#555}
+.bf .t{display:inline-block;font-size:14px;font-weight:bold;padding:1px 8px;border-radius:6px;background:#e6f4f1;color:#0f766e;margin-right:4px}
+.bf .t.c{background:#fff1e0;color:#b45309}.bf b.k{display:block;margin-top:8px;color:#333}
+.bf .q{white-space:pre-wrap;background:#f8faf9;border-radius:8px;padding:8px 10px;margin-top:2px}
+.bf a.g{display:inline-block;margin-top:10px;padding:9px 16px;border-radius:8px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold}
+.bx{border:1px solid #d9dee5;border-radius:10px;padding:14px 16px;margin:0 0 16px;background:#f4f8f7;font-size:17px;line-height:1.7}
+.wn{border:1px solid #f0e2a0;border-radius:10px;padding:10px 14px;background:#fffbe6;font-size:15px;line-height:1.6;margin:0 0 16px}
+.sb{display:inline-block;padding:12px 20px;border-radius:10px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:bold;font-size:18px}
+</style>
+<div class="bx"><b>충남</b>와 그 안의 시·군·구, 지역 공공기관이 운영하는 혜택 가운데 공공데이터에 <b>대상 나이가 55~70세 이상부터</b>로 등록된 개인·가구 대상 혜택을 많이 찾는 순서로 골랐어요. 시·군·구 혜택은 그 지역에 사는 분만 받을 수 있는 경우가 많으니 담당 기관을 꼭 확인해 주세요. 전국 공통 혜택은 따로 정리한 글과 검색 페이지에서 볼 수 있어요.<br><br><a class="sb" href="https://byejun.github.io/maeil-jiwon/?sido=충남&amp;age=65" target="_blank" rel="noopener">🔎 내 나이·지역으로 맞춤 혜택 찾기</a></div>
+<div class="wn">⚠️ 아래 내용은 공공데이터(행정안전부_대한민국 공공서비스(혜택) 정보 (공공데이터포털)) 원문을 그대로 옮긴 거예요. 실제로 받을 수 있는지와 금액·기간은 담당 기관이 판단하니, <b>신청 전에 꼭 원문과 문의처로 확인</b>해 주세요. (2027-01-02 기준)</div>
+<div class="bf"><div class="m"><span class="t">기타</span> 주거·자립 · 충청남도</div><h3>1. 고령자 주택개조 지원사업</h3><div>○ 수급자, 차상위 등에 속한 만 65세 이상 고령자에게 주택 개보수 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 소득인정액이 기준중위소득 50% 이하(수급자, 차상위 등)인 만 65세 이상 고령자</div><b class="k">지원 내용</b><div class="q">○ 소득인정액이 기준중위소득 50% 이하(수급자, 차상위 등)인 만 65세 이상 고령자에게 주택 개보수 지원
+    - 화장실개선, 문턱 낮추기, 미끄럼방지시설, 안전손잡이 설치, 배리어프리분야 등(건축·설비 부문 포함)(가구당 700만원 이내)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 충청남도 주택도시과/041-635-4668||천안시 복지정책과/041-521-5625||공주시 허가건축과/041-840-7705||보령시 건축과 … (원문에서 계속)</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003410&amp;bnefType=all&amp;svcId=644000000204" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 충청남도홍성의료원</div><h3>2. 취약계층 시니어 건강하세효 건강검진사업</h3><div>충청남도내 65세이상 의료급여수급권자 및 차상위계층 대상 건강검진 지원</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 충남도내 65세 이상 의료급여수급권자
+○ 충남도내 차상위 계층</div><b class="k">지원 내용</b><div class="q">○ 취약계층(의료급여수급권자, 차상위계층)을 대상으로한 건강검진
+ - 기본검진(신체계층, 혈압, 혈액, X-ray, 당뇨검사, 이상지질혈증 검사 등)
+ - 갑상선 검사, 머리CT, 흉부CT, 경추CT,요추CT,경동맥초음파, 복부초음파, 종양표지자, 골밀도검사 중 택 1</div><b class="k">신청 방법 · 문의</b><div class="q">직접입력
+문의: 종합검진센터/041-630-6176</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001405&amp;bnefType=all&amp;svcId=O00109100005" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 충청남도천안의료원</div><h3>3. 취약계층 의료지원사업</h3><div>만65세이상 취약계층도민(의료급여, 차상위, 건강보험 납부 하위20%) 진료 및 수술비지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ (공통)충남도내 주소를 두고 있는 만 65세 이상 취약계층
+○ 의료급여 1종 및 2종, 차상위본인부담경감대상자
+○ 건강보험 납부 하위20%이하(20분위 중 4분위 이하)
+○ 장애정도가 심한 장애인(나이 제한 없음)
+○ 기준 중위소득 80% 이하를 충족하면서 관할 지역 보건소장이 지원이 필요하다고 인정하는 자</div><b class="k">지원 내용</b><div class="q">○ 도내 저소득층 노인을 대상으로 노인성 질환에 대한 진료비 지출 부담을 해소하고 실질적인 의료 혜택을 제공하여 삶의 질을 향상시키고자 함
+ - 척추, 어깨, 손목질환, 인공관절,  전립선비대증, 여성 요실금 질환에 대한 검진 및 수술 본인 부담금 전액 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청||직접입력
+문의: 공공의료본부 공공의료팀/041-570-7388</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001958&amp;bnefType=all&amp;svcId=O00107400012" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">이용권</span> 행정·안전 · 충청남도 아산시</div><h3>4. 고령운전자 운전면허 자진반납 지원</h3><div>운전면허를 자진반납한 만 70세 이상에게 지역화폐 지급</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 만 70세이상 운전면허 소지자(주민등록상 관내거주자)중 운전면허 자진 반납자</div><b class="k">지원 내용</b><div class="q">○ 만 70세 이상 운전면허 소지자(주민등록상 관내거주자)중 운전면허 자진 반납자에게 지역화폐(일반 반납자: 아산사랑상품권 10만원, 실제 운전자로서 증빙자료를
+     제출한 사람: 아산사랑상품권 20만원) 지급
+       - 1인당 1회 한정 지급</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 교통행정과/041-540-2685||염치읍/041-537-3021||배방읍/041-537-3059||송악면/041-537-3039||탕정면/04 … (원문에서 계속)</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006514&amp;bnefType=all&amp;svcId=452000000174" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">시설이용</span> 문화·환경 · 아산시시설관리공단</div><h3>5. 아산시 생태곤충원 입장료 감면</h3><div>사회적 취약계층에게 생태곤충원 입장료 감면(대상별 상이)</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">심한 장애로 등록된 장애인
+아산시민
+65세 이상인 사람
+아산스파비스 이용권 소지자(티켓 및 영수증 지참 필수)</div><b class="k">지원 내용</b><div class="q">○ 성인 할인권(3,000원 -&gt; 2,000원)
+○ 어린이 할인권(2,000원 -&gt; 1,500원)
+ - 장애정도가 심하지 않은 장애인
+ - 단체(내국인 20인 이상, 외국인 10인 이상)
+ - 65세 이상
+ - 아산시민(신분증 제시자)
+ - 군인
+ - 아산스파비스 고객(MOU 체결: 이용권 및 영수증 지참 시)
+ ※ 사용료를 면제 또는 감면 받고자 하는 자가 사용허가를 신청하는 경우에는 사용료의 면제나 감면사유를 증명할 수 있는 서류 등을 붙이거나 제시하여야 한 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 생태곤충원/041-538-1980</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001901&amp;bnefType=all&amp;svcId=O00032900004" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">현물</span> 보호·돌봄 · 충청남도</div><h3>6. 무료경로식당 및 저소득 재가노인 식사배달</h3><div>저소득층 독거노인에게 무료급식 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 저소득층 독거노인</div><b class="k">지원 내용</b><div class="q">○ 무료경로식당 및 저소득 재가노인 식사배달 사업을 통해 저소득 독거노인들에게 식사를 제공</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지국 노인정책과/041-635-2623</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005485&amp;bnefType=all&amp;svcId=644000000220" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 생활안정 · 충청남도</div><h3>7. 민주화운동 관련자 예우 및 지원</h3><div>민주화운동 관련자에게 명예수당 지원, 관련자 및 유족 등에게 생활지원비, 장제비 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">1. 생활지원비 및 장제비
+○ 충청남도에 주민등록을 두고 1년 이상 계속 거주하고 있는 민주화운동 관련자 또는 유족으로서,
+○ 월 소득액이 국민기초생활보장법 제2조제11호에 따른 기준중위소득 100퍼센트 이하인 가구(세대)
+     (단, 사망으로 인해 민주화운동 관련자가 된 경우 중위소득과 관계없이 지원)
+      ※ 장제비는 관련자가 사망하면 소득여건에 관계없이 유족이나 실제로 장례를 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 생활지원비(매월 10만원)
+○ 명예수당(매월 6만원)
+○ 장제비(100만원)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 자치안전실 자치행정과/041-635-2334</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005918&amp;bnefType=all&amp;svcId=644000000230" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 생활안정 · 충청남도 서산시</div><h3>8. 보훈선양사업 추진 및 지원</h3><div>보훈수당 지급</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 참전명예수당
+ - 지급대상 : 참전유공자
+○ 참전유공자 생일축하금 지급
+ - 지급대상 : 참전유공자
+○ 참전유공자 배우자 복지수당 지급
+ - 지급대상 : 사망한 참전유공자의 배우자
+○ 보훈명예수당
+ - 지급대상 : 19종 (국가유공자 및 특수임무수행자)
+○ 생활보조수당
+ - 지급대상 : 보훈수당 지급대상에 해당하면서 기초생활수급자이거나 차상위계층인 자
+※ “참전유공자”란 다음 각목의 어느 … (원문에서 계속)</div><b class="k">지원 내용</b><div class="q">○ 참전명예수당
+ -  지급대상 : 참전유공자
+ -  지 급 액  :  월 500천원
+○ 참전유공자 생일축하금 지급
+ - 지급대상 : 참전유공자
+ - 지 급 액  :  연 100천원
+○ 참전유공자 사망위로금 지급
+ - 지급대상 : 사망한 참전유공자의 배우자 등(선순위자)
+ - 지 급 액  :  1회 300천원
+○ 참전유공자 배우자 복지수당 지급
+ - 지급대상 : 사망한 참전유공자의 배우자
+ - 지 급 액  :  월 250천원
+○ 보훈명예수당
+ - 지급대상 : 1 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 사회복지과 복지정책팀/041-660-2674</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004475&amp;bnefType=all&amp;svcId=453000000187" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 보호·돌봄 · 충청남도 보령시</div><h3>9. 효도수당</h3><div>4대이상 가정에 효도수당 지원</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 4대 이상이 실제 거주하면서 같은 세대에 주민등록이 되어 있는 가정에서 70세 이상의 직계존속을 부양하는 사람</div><b class="k">지원 내용</b><div class="q">○ 지원대상 : 효도수당 신청일 현재 4대 이상 가정으로 실질적으로 70세 이상의 직계존속을 부양하는 사람
+○ 지원내용 : 1명당 월 5만원 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 경로장애인과/041-930-3611</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002513&amp;bnefType=all&amp;svcId=451000000112" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">기타</span> 보호·돌봄 · 충청남도 당진시</div><h3>10. 당진시 노인목욕비 및 이·미용지원</h3><div>70세 이상 수급자 등 어르신에게 목욕비 및 이미용비 지원</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 당진관내 70세 이상 기초수급자, 차상위 계층 어르신</div><b class="k">지원 내용</b><div class="q">○ 70세 이상 기초수급자, 차상위계층에게 목욕비 및 이미용비 용도의 노인복지카드 지급(1인당 1년간 144,000원 지급/ 반기별 72,000원 지급)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 경로장애인과/041-350-3346</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002486&amp;bnefType=all&amp;svcId=568000000107" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 생활안정 · 충청남도 서천군</div><h3>11. 보건기관 이용 65세 이상 환자 및 장애인 약제비 지원</h3><div>보건기관 내소자 중 65세 이상 환자 및 장애인에게 약제비 본인부담금 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 서천군에 주민등록을 둔 보건기관 내소자 중 만 65세 이상 환자 및 장애인</div><b class="k">지원 내용</b><div class="q">○ 서천군에 주민등록을 둔 보건기간 내소자 중 65세 이상 환자 및 장애인 대상으로 약제비 본인부담금 1천원 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 서천군보건소/041-950-6757</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005883&amp;bnefType=all&amp;svcId=458000000115" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 보호·돌봄 · 충청남도 태안군</div><h3>12. 효행장려금 지급</h3><div>3대 이상 함께 거주하는 가정에 효행장려금 지급</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 70세 이상 직계존속과 직계비속을 포함한 3대이상 가구 중 태안군에 1년 이상 주민등록을 같이하고 함께 거주하는 가정</div><b class="k">지원 내용</b><div class="q">○ 대상 : 70세 이상 직계존속과 직계비속을 포함한 3대이상 가구 중 태안군에 1년 이상 주민등록을 같이하고 함께 거주하는 가정
+○ 지원기준일 : 매년 10월 1일
+○ 지원액 : 30만원(가구별 연 1회 / 10월중 지급)
+○ 지원방법 : 가족 중 지정된 계좌에 현금 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 가족정책과/041-670-2838</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002348&amp;bnefType=all&amp;svcId=462000000305" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">이용권</span> 보호·돌봄 · 충청남도 천안시</div><h3>13. 어르신 효도복지서비스권 지원</h3><div>70세 이상 기초생계급여 대상자에게 이·미용 및 목욕비 지원(지원방식:천안사랑카드)</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">70세이상 기초생계급여 대상자</div><b class="k">지원 내용</b><div class="q">- 사업대상 : 70세 이상 기초생계급여 수급자
+- 사업내용 : 70세이상 생계급여 대상자에게 이미용권 및 목욕권 지급
+- 지급기준 : 12,000원/월 분기별 지급(연 144,000원)
+- 지급시기 : 1분기(1월), 2분기(4월), 3분기(7월), 4분기(10월)
+- 지급방식 : 천안사랑카드
+- 지급절차 : 당사자 관할 읍면동 행정복지센터 신청 -&gt; 시청 분기별 명단 취합 및 확인 후 지급</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 노인복지과/041-521-5438</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000450&amp;bnefType=all&amp;svcId=449000000105" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 충청남도공주의료원</div><h3>14. 치매조기검진사업</h3><div>만60세이상 어르신에게 치매 조기 검진 지원</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">1. 공주시 및 청양군에 거주하는 만 60세 노인으로 보건소장이 치매예방 및 관리를 위하여 치매정밀검진이 필요하다고 인정 하는자.
+2. 치매안심센터 이용자 주소지 제한 완화 제도로 주민등록상 주소지가 아니더라도 타지역(실거주지)에서도 이용이 가능함.
+    (치매검진비 지원의 경우 주소지 외 협력병원에서 검사를 받은 경우 해당 주민등록상 주소지 치매안심센터로 직접 신청)</div><b class="k">지원 내용</b><div class="q">치매 검진 및 검사(혈액 검사 및 CT)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 공공의료팀/041-962-1337</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001904&amp;bnefType=all&amp;svcId=O00108600005" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t c">현금</span> 행정·안전 · 충청남도 부여군</div><h3>15. 고령운전자 운전면허 자진반납 지원</h3><div>운전면허를 자진반납한 만 70세 이상에게 인센티브 지급</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 70세 이상 운전면허증 자진반납자</div><b class="k">지원 내용</b><div class="q">○ 부여군에 주소를 둔 70세 이상 고령운전자 중 운전면허증을 자진반납하는 경우 인센티브(지역화폐 20만원) 지급</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 경제교통과/041-830-2277</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006031&amp;bnefType=all&amp;svcId=457000000139" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">현물</span> 보건·의료 · 충청남도 당진시</div><h3>16. 거동불편 어르신 성인용 보행기 지원</h3><div>65세 이상 어르신에게 성인용 보행기 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 65세 이상
+○ 거동이 불편한 어르신</div><b class="k">지원 내용</b><div class="q">○ 당진시 주소를 둔 65세 이상 어르신 중 장기요양등급외 판정자 또는 보행불편자에게 성인용 보행기 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 경로장애인과/041-350-3346</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003804&amp;bnefType=all&amp;svcId=568000000113" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span><span class="t c">현금</span> 보건·의료 · 충청남도 서산시</div><h3>17. 무연고 어르신 이송처치료 지원</h3><div>조건을 충족하는 무연고 수급자 어르신에게 이송처치료 지원</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">만 65세이상 기초생활수급권자 노인으로
+○ 주민등록등본상 1인가구 이면서 가족관계증명서상 1촌 직계혈족이 없거나 사망한경우, 혼인관계증명서상 배우자가 없거나 사망한 경우,
+○ 서산시 생활보장위원회에서 심의한 결과 부양가족 전원에 대하여 해체 심사 의결을 받은 사람</div><b class="k">지원 내용</b><div class="q">○ 서산시에 거주하는 무연고 기초생활수급자 어르신의 응급상황 발생시 사설구급차 이용에 따른 이송처치료 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 서산시청 경로장애인과/041-660-2348</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003933&amp;bnefType=all&amp;svcId=453000000183" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">이용권</span> 생활안정 · 충청남도 부여군</div><h3>18. 노인 목욕비 및 이·미용비 지원</h3><div>저소득 어르신 등에게 목욕 및 이미용비 쿠폰 지원</div><div class="m">👤 대상 나이(데이터 기준): 70세 이상</div><b class="k">지원 대상</b><div class="q">○ 만70세 이상 관내 저소득 어르신(기초생활수급자(생계·의료·주거) 및 차상위계층)</div><b class="k">지원 내용</b><div class="q">○ 지원내용
+ - 목욕 및 이미용비 지원쿠폰 분기당 3매 지급
+ - 저소득 어르신 건강한 생활 조성</div><b class="k">신청 방법 · 문의</b><div class="q">신청불필요
+문의: 가족행복과/041-830-2507</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004471&amp;bnefType=all&amp;svcId=457000000129" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">현물</span> 보건·의료 · 충청남도</div><h3>19. 치매환자 관리지원</h3><div>재가(집에서 거주하는)치매환자 돌봄에 필요한 위생관리용품,인지강화물품 등 조호물품 무상제공</div><div class="m">👤 대상 나이(데이터 기준): 65세 이상</div><b class="k">지원 대상</b><div class="q">○ 치매상담센터 등록자 중 재가(집에 거주하는) 치매환자</div><b class="k">지원 내용</b><div class="q">○ 지원대상 : 치매안심센터에 등록된 재가(집에 거주하는)치매환자
+    - 한달 이상 입소, 입원시 해당기간에 대해서 물품을 제공 하지 않음
+○ 지원내용 : 인지강화·재활 용품, 미끄럼방지용품, 약달력, 약보관함, 기저귀 및 위생관리용품, 물티슈, 방수매트, 위생매, 욕창예방용품 등 조호물품 지급
+ ※ 지자체별 보유 품목 상이하여, 해당 거주 지역 치매안심센터를 통해 확인
+○ 제공기간:  신청일 기준 최대 1년까지 제공 가능
+ - 기초생활수급자 및 차상위계층 … (원문에서 계속)</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건복지국 건강증진식품과/041-635-4339</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005412&amp;bnefType=all&amp;svcId=644000000219" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bf"><div class="m"><span class="t">서비스(의료)</span> 보건·의료 · 충청남도 청양군</div><h3>20. 치매 조기검진 지원</h3><div>60세 이상 지역주민에게 치매검진(선별,진단,감별검사) 지원</div><div class="m">👤 대상 나이(데이터 기준): 60세 이상</div><b class="k">지원 대상</b><div class="q">○ 주민등록 상 청양군 주소를 둔 60세 이상 지역주민
+    (소득기준에 따라 구분 지원)
+   - 기준중위소득 120% 이하인 자(국비지원)
+   - 기준중위소득 120% 초과인 자(군비지원)</div><b class="k">지원 내용</b><div class="q">○ 60세 이상 지역주민에 대한 치매조기검진비 지원
+ - 인지선별검사
+ - 인지저하자 치매 진단검사 지원
+ - 진단검사 결과 추가검사 필요시 치매 감별검사 지원</div><b class="k">신청 방법 · 문의</b><div class="q">방문신청
+문의: 보건의료원/041-940-4537</div><a class="g" href="https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002371&amp;bnefType=all&amp;svcId=459000000114" target="_blank" rel="noopener">정부 원문에서 자세히 보기</a></div>
+<div class="bx">사는 지역의 시·군·구 혜택까지 보려면 → <a href="https://byejun.github.io/maeil-jiwon/?sido=충남&amp;age=65" target="_blank" rel="noopener">맞춤 지원금 찾기</a></div>
+<p style="font-size:14px;color:#555;line-height:1.6">출처: 행정안전부_대한민국 공공서비스(혜택) 정보 (공공데이터포털) · 이용허락범위 제한 없음. 이 글은 개인이 운영하는 정보 모음이며 행정안전부·정부24·각 기관과 관련이 없어요. 내용이 길면 앞부분만 싣고 원문 링크를 붙였어요.</p>
