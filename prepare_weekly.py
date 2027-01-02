@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -91,7 +92,7 @@ def main():
     if run(GIT, "push", "-q", "origin", "main") != 0:
         result(ok=False, reason="GitHub 올리기 실패")
 
-    url = f"{PAGES}topic_{slug}.txt"
+    url = f"{PAGES}topic_{urllib.parse.quote(slug)}.txt"  # 한글 주제명은 인코딩해야 urlopen이 돼요
     for _ in range(48):  # 배포 기다리기 (최대 약 12분)
         try:
             with urllib.request.urlopen(f"{url}?t={time.time()}", timeout=20) as r:
